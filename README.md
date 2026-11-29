@@ -1,5 +1,17 @@
 # Hi, I'm Haitham 👋
 
+Angular expert and full-stack engineer in Morocco, building at the intersection
+of web apps, blockchain (Solidity), and AI tooling (Claude Code plugins).
+
+**Stack:** TypeScript · Angular · NestJS · Express · Spring Boot · Solidity · ethers.js
+
+**Exploring:** smart contract security · AI agents
+
+🌐 [ashetm.com](https://ashetm.com) · 📦 [npm](https://www.npmjs.com/~ashetm)
+
+<!--
+# Hi, I'm Haitham 👋
+
 Angular expert and full-stack engineer based in Morocco, building at the
 intersection of web apps, AI tooling, and blockchain.
 
@@ -38,6 +50,7 @@ intersection of web apps, AI tooling, and blockchain.
 
 ## Find me
 🌐 [ashetm.com](https://ashetm.com) · 📦 [npm](https://www.npmjs.com/~ashetm)
+-->
 
 <!--
 ### About me
