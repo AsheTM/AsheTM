@@ -1,3 +1,35 @@
+# Hi, I'm Haitham 👋
+
+Angular expert and full-stack engineer based in Morocco, building at the
+intersection of web apps, AI, and blockchain.
+
+## What I do
+- **Front-end:** Reusable Angular libraries and component systems
+- **Back-end:** APIs with NestJS, Express, and Java / Spring Boot
+- **Blockchain:** Solidity smart contracts and web3 integrations
+- **AI:** Exploring AI engineering (LLM-powered apps, agents, tooling)
+
+## Selected work
+- [ng-components](https://github.com/AsheTM/ng-components) – Angular workspace of reusable UI libraries
+- [ng-wallet](https://github.com/AsheTM/ng-wallet) – Angular libraries for web3 / wallet integration
+- [ng-services](https://github.com/AsheTM/ng-services) – Shared Angular services
+- <your best Solidity / smart contract repo>
+- <your best AI project>
+
+## Tech stack
+**Languages:** TypeScript, JavaScript, Java, Solidity
+**Front-end:** Angular, Nuxt, Sass
+**Back-end:** NestJS, Express, Spring Boot
+**Web3:** Solidity, smart contracts, web3
+
+## Currently exploring
+- Smart contract development and security
+- AI engineering: <specific thing, e.g. LLM agents, RAG, fine-tuning>
+
+## Find me
+🌐 [ashetm.com](https://ashetm.com) · 📦 [npm](https://www.npmjs.com/~ashetm)
+
+<!--
 ### About me
 
 Hi there, 
@@ -11,6 +43,7 @@ I'm currently trying to master what I know. And also trying to learn new stuffs 
 
 For my personal work projects, I'm trying to apply what I know with the best practice in public projects. 
 Those public ones present in my Github account are the ones I'm talking about.
+-->
 
 <!--
 **AsheTM/AsheTM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
