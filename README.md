@@ -1,9 +1,10 @@
 # Hi, I'm Haitham 👋
 
-Angular expert and full-stack engineer in Morocco, building at the intersection
+Certified Angular expert, Typescript Expert, AI Engineer and full-stack engineer in Morocco, building at the intersection
 of web apps, blockchain (Solidity), and AI tooling (Claude Code plugins).
 
-**Stack:** TypeScript · Angular · NestJS · Express · Spring Boot · Solidity · ethers.js
+I build Angular libraries, full-stack apps and Solidity smart contracts,
+and I'm exploring AI tooling with Claude Code plugins.
 
 **Exploring:** smart contract security · AI agents
 
