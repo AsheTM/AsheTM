@@ -1,36 +1,40 @@
 # Hi, I'm Haitham 👋
 
 Angular expert and full-stack engineer based in Morocco, building at the
-intersection of web apps, AI, and blockchain.
+intersection of web apps, AI tooling, and blockchain.
 
 ## What I do
 - **Front-end:** Reusable Angular libraries and component systems
 - **Back-end:** APIs with NestJS, Express, and Java / Spring Boot
-- **Blockchain:** Solidity smart contracts and web3 integrations
-- **AI:** AI agents and tooling
+- **Blockchain:** Solidity smart contracts and Angular + ethers.js dApps
+- **AI:** Claude Code plugins that automate git and npm package workflows
 
 ## Selected work
 
-**Front-end**
-- [ng-components](https://github.com/AsheTM/ng-components) – Angular workspace of reusable UI libraries
-- [ng-wallet](https://github.com/AsheTM/ng-wallet) – Angular libraries for web3 / wallet integration
-- [ng-services](https://github.com/AsheTM/ng-services) – Shared Angular services
+**AI**
+- [agent-kit](https://github.com/AsheTM/agent-kit) – Claude Code plugin marketplace.
+  `ashetm-git` handles branches, commits, issues, PRs and milestones on GitHub, GitLab or Bitbucket,
+  with a hook that blocks force-pushes to `main`. `ashetm-npm-package` handles audit, upgrade,
+  release and publish for npm packages.
 
 **Blockchain**
-- [sample-erc20](https://github.com/AsheTM/sample-erc20) – Sample ERC-20 token smart contract in Solidity
+- [sample-erc20](https://github.com/AsheTM/sample-erc20) – ERC-20 token written from scratch in Solidity
+  (Truffle, tests, deploy scripts) with an Angular + ethers.js front end to interact with it
+- [ng-wallet](https://github.com/AsheTM/ng-wallet) – Angular libraries for web3 / wallet integration
 
-**AI**
-- [agent kit](<link>) – <one line: what it does>
+**Front-end**
+- [ng-components](https://github.com/AsheTM/ng-components) – Angular workspace of reusable UI libraries
+- [ng-services](https://github.com/AsheTM/ng-services) – Shared Angular services
 
 ## Tech stack
 **Languages:** TypeScript, JavaScript, Java, Solidity
 **Front-end:** Angular, Nuxt, Sass
 **Back-end:** NestJS, Express, Spring Boot
-**Web3:** Solidity, smart contracts, web3
+**Web3:** Solidity, Truffle, ethers.js
 
 ## Currently exploring
 - Smart contract development and security
-- AI agents
+- AI agents and Claude Code tooling
 
 ## Find me
 🌐 [ashetm.com](https://ashetm.com) · 📦 [npm](https://www.npmjs.com/~ashetm)
