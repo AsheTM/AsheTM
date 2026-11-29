@@ -7,14 +7,20 @@ intersection of web apps, AI, and blockchain.
 - **Front-end:** Reusable Angular libraries and component systems
 - **Back-end:** APIs with NestJS, Express, and Java / Spring Boot
 - **Blockchain:** Solidity smart contracts and web3 integrations
-- **AI:** Exploring AI engineering (LLM-powered apps, agents, tooling)
+- **AI:** AI agents and tooling
 
 ## Selected work
+
+**Front-end**
 - [ng-components](https://github.com/AsheTM/ng-components) – Angular workspace of reusable UI libraries
 - [ng-wallet](https://github.com/AsheTM/ng-wallet) – Angular libraries for web3 / wallet integration
 - [ng-services](https://github.com/AsheTM/ng-services) – Shared Angular services
-- <your best Solidity / smart contract repo>
-- <your best AI project>
+
+**Blockchain**
+- [sample-erc20](https://github.com/AsheTM/sample-erc20) – Sample ERC-20 token smart contract in Solidity
+
+**AI**
+- [agent kit](<link>) – <one line: what it does>
 
 ## Tech stack
 **Languages:** TypeScript, JavaScript, Java, Solidity
@@ -24,7 +30,7 @@ intersection of web apps, AI, and blockchain.
 
 ## Currently exploring
 - Smart contract development and security
-- AI engineering: <specific thing, e.g. LLM agents, RAG, fine-tuning>
+- AI agents
 
 ## Find me
 🌐 [ashetm.com](https://ashetm.com) · 📦 [npm](https://www.npmjs.com/~ashetm)
